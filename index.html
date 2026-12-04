@@ -97,7 +97,7 @@ footer{padding:30px 44px 60px;color:var(--faint);font-size:12.5px;display:flex;g
 </head>
 <body>
 <canvas id="gl" aria-hidden="true"></canvas><div class="vignette"></div><div class="scrim" id="scrim"></div>
-<header class="top" id="top"><div class="logo"><i>S</i>Studio</div><nav><a href="#how">How it works</a><a href="#catalog">Agents</a></nav><a class="cta primary" href="#catalog">Browse 36 agents</a></header>
+<header class="top" id="top"><div class="logo"><i>S</i>Studio</div><nav><a href="#how">How it works</a><a href="#catalog">Agents</a><a href="#who">Who it's for</a></nav><a class="cta primary" href="#early">Get early access</a></header>
 <div class="rail" id="rail"><span></span><span></span><span></span><span></span><span></span></div>
 <div id="hud"></div>
 <main class="page">
@@ -106,7 +106,7 @@ footer{padding:30px 44px 60px;color:var(--faint);font-size:12.5px;display:flex;g
    <span class="eyebrow"><b></b>Agentic services for small and mid-size teams</span>
    <h1>Agents that do the work.<br><em>You make the call.</em></h1>
    <p class="lede">Thirty-six specialist agents for finance, legal, revenue, customers, fulfilment and operations. Each reads your documents, shows the evidence behind every finding, and drafts the next step for you to approve.</p>
-   <div class="btns"><a class="cta primary" href="#catalog">Explore the agents</a><a class="cta" href="#how">How they work</a></div>
+   <div class="btns"><a class="cta primary" href="#catalog">Explore the agents</a><a class="cta" href="#who">Who it's for</a></div>
   <div class="facts"><div><div class="v">36</div><div class="l">specialist agents</div></div><div><div class="v">6</div><div class="l">teams covered</div></div><div><div class="v">0</div><div class="l">messages sent on their own</div></div></div>
   </div>
   
@@ -131,6 +131,29 @@ footer{padding:30px 44px 60px;color:var(--faint);font-size:12.5px;display:flex;g
   <div class="bar"><span id="filters"></span></div>
   <div id="groups"></div>
  </div></section>
+<!-- aud:start -->
+<style>
+.aud{position:relative;z-index:2;padding:90px 44px 40px;max-width:1200px;margin:0 auto}
+.aud h2{font-size:34px;letter-spacing:-.03em;margin:8px 0 6px;font-weight:600}.aud .sub{color:var(--muted);max-width:640px;margin:0 0 28px}
+.aud-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.aud-card{border:1px solid var(--line);border-radius:18px;padding:20px;background:linear-gradient(160deg,rgba(18,22,29,.78),rgba(9,11,15,.66));backdrop-filter:blur(14px)}
+.aud-card h3{font-size:19px;margin:8px 0 6px;letter-spacing:-.01em}.aud-card p{color:#c0c7d1;font-size:14px;margin:0 0 14px}
+.aud-card ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.aud-card li a{display:flex;flex-direction:column;justify-content:center;min-height:48px;padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.03);font-weight:600;font-size:14px}
+.aud-card li{position:relative}.aud-card li span{position:absolute;left:13px;bottom:7px;font-size:12px;color:var(--faint);pointer-events:none}
+.aud-card li a{padding-bottom:22px}.aud-card li a:hover{border-color:var(--line2);background:rgba(255,255,255,.06)}
+.ea{position:relative;z-index:2;max-width:1120px;margin:30px auto 40px;padding:30px 34px;border-radius:22px;border:1px solid var(--line2);background:radial-gradient(120% 160% at 0% 0%,rgba(157,188,255,.16),transparent 60%),rgba(9,11,15,.8);display:grid;grid-template-columns:1.4fr 1fr;gap:24px;align-items:center}
+.ea h2{font-size:28px;margin:6px 0 8px;letter-spacing:-.02em}.ea p{color:#c0c7d1;margin:0;font-size:14.5px}.ea small{display:block;color:var(--faint);margin-top:10px;font-size:12.5px}
+.ea .cta{height:52px;padding:0 24px;font-size:15px;justify-content:center}.ea .acts{display:flex;flex-direction:column;gap:10px}
+.soon{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:14px;border:1px dashed var(--line2);color:var(--muted);font-size:13.5px}
+.soon b{color:var(--text)}
+@media (max-width:980px){.aud-grid{grid-template-columns:1fr 1fr}.ea{grid-template-columns:1fr}}
+@media (max-width:620px){.aud{padding:64px 18px 24px}.aud h2{font-size:27px}.aud-grid{grid-template-columns:1fr}.ea{margin:20px 14px 30px;padding:22px 18px}.ea h2{font-size:23px}}
+</style>
+<section class="aud" id="who"><span class="num">WHO IT'S FOR</span><h2>Start with the work that eats your week.</h2><p class="sub">Pick what fits you. Each agent opens on sample records, so you can see exactly what it does before you trust it with yours.</p><div class="aud-grid"><article class="aud-card"><span class="num">INDIVIDUAL</span><h3>Your own inbox and money</h3><p>Stop missing the replies, renewals and charges that slip through a busy week.</p><ul><li><a href="relay/">Relay</a><span>one inbox, replies drafted</span></li><li><a href="pennyleak/">Pennyleak</a><span>catch double charges</span></li><li><a href="renew/">Renew</a><span>renewals before they bill</span></li></ul></article><article class="aud-card"><span class="num">FREELANCER</span><h3>Clients, proposals, getting paid</h3><p>Win work with short, personal proposals and get paid without awkward chasing.</p><ul><li><a href="proposal/">Proposal</a><span>tailored proposals</span></li><li><a href="collect/">Collect</a><span>polite invoice reminders</span></li><li><a href="follow/">Follow</a><span>follow-ups that land</span></li><li><a href="cited/">Cited</a><span>get found in AI search</span></li></ul></article><article class="aud-card"><span class="num">SMALL BUSINESS</span><h3>Customers, orders, reviews</h3><p>Answer customers fast, handle returns and keep stock right, with a person approving every reply.</p><ul><li><a href="frontdesk/">Front Desk</a><span>website receptionist</span></li><li><a href="reply/">Reply</a><span>review responses</span></li><li><a href="returns/">Returns</a><span>return decisions</span></li><li><a href="stock/">Stock</a><span>reorder alerts</span></li></ul></article><article class="aud-card"><span class="num">COMPANY OR TEAM</span><h3>Contracts, compliance, hiring</h3><p>Give every team an agent that shows its sources, with roles, audit logs and two-person approval.</p><ul><li><a href="clause/">Clause</a><span>contract review</span></li><li><a href="triage/">Triage</a><span>support routing</span></li><li><a href="assure/">Assure</a><span>security questionnaires</span></li><li><a href="screen/">Screen</a><span>fair hiring screens</span></li></ul></article></div></section>
+<section class="ea" id="early"><div><span class="num">EARLY ACCESS</span><h2>Want Studio on your own data?</h2><p>We're onboarding a small group of freelancers, shops and teams to connect their real inbox, invoices and tickets. Tell us who you are and which agents you need first.</p><small>The button opens your own email app with a short template. This site has no forms, no cookies and no tracking.</small></div>
+<div class="acts"><a class="cta primary" href="mailto:daneshrana45-jza3mh@mail.grokbot.com?subject=Studio%20early%20access&amp;body=Hi%20Studio%20team%2C%0A%0AI%20would%20like%20early%20access.%0A%0AI%20am%3A%20%28individual%20/%20freelancer%20/%20small%20business%20/%20company%29%0ATeam%20size%3A%0AWhat%20I%20do%3A%0AAgents%20I%20want%20first%3A%0ATools%20I%20use%20%28Gmail%2C%20Slack%2C%20Jira%2C%20Shopify%2C%20Xero...%29%3A%0A%0AThanks">Request early access by email</a><div class="soon"><span aria-hidden="true">📱</span><span><b>Coming soon to iOS and Android.</b> Until then, add Studio to your home screen from your browser.</span></div></div></section>
+<!-- aud:end -->
  <footer><span>Every agent runs in your browser on fictional records, using fixed rules rather than a live AI model.</span><span>Not legal, tax or financial advice.</span><span>Agents draft; people decide and send.</span></footer>
 </main>
 <script src="catalog-data.js"></script>
