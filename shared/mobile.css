@@ -1,0 +1,20 @@
+/* Studio app shell on phones: bottom navigation, large tap targets, safe areas. */
+.mnav{display:none}
+@media (max-width:820px){
+  .mnav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:9500;height:calc(64px + env(safe-area-inset-bottom));padding:0 max(6px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(6px,env(safe-area-inset-left));background:rgba(7,9,12,.94);border-top:1px solid rgba(255,255,255,.1);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px)}
+  .mnav a,.mnav button{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:56px;color:#8b94a3;font:600 11px/1.1 Inter,ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif;text-decoration:none;background:none;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .mnav svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .mnav .on{color:#eef1f5}.mnav .on svg{stroke:#9dbcff}
+  .mnav a:active,.mnav button:active{transform:scale(.94)}
+  body{padding-bottom:calc(72px + env(safe-area-inset-bottom))!important}
+  body.has-mnav .pf-launch,body.has-mnav #toast,body.has-mnav .toast{bottom:calc(76px + env(safe-area-inset-bottom))!important}
+  /* large tap targets */
+  .btn,.cta,.tabs button,.tab,.mnav-hit{min-height:44px}
+  .row{min-height:56px}
+  .tabs button{padding-left:14px;padding-right:14px}
+  input,select,textarea{font-size:16px!important}
+  body.k-home header.top{padding-top:env(safe-area-inset-top);height:calc(64px + env(safe-area-inset-top))!important;padding-left:max(18px,env(safe-area-inset-left))!important;padding-right:max(18px,env(safe-area-inset-right))!important}
+  body.k-home header.top nav{display:none!important}
+}
+@media (display-mode:standalone){.install-hint{display:none!important}}
+@media (max-width:820px){body.k-agent header.top{padding-top:max(14px,env(safe-area-inset-top))}}

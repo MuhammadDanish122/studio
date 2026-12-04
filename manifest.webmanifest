@@ -1,0 +1,23 @@
+{
+  "name": "Studio · 36 AI agents",
+  "short_name": "Studio",
+  "description": "AI agents for invoices, contracts, support, sales, orders and hiring. Each shows its evidence and waits for your approval.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#06080b",
+  "theme_color": "#06080b",
+  "categories": ["business", "productivity", "finance"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "All agents", "url": "./#catalog" },
+    { "name": "Relay inbox", "url": "./relay/" },
+    { "name": "Pennyleak", "url": "./pennyleak/" }
+  ]
+}
