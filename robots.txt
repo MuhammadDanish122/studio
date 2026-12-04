@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://muhammaddanish122.github.io/studio/sitemap.xml
