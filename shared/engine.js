@@ -84,7 +84,7 @@ function renderList(){
  el.querySelectorAll('.row').forEach(b=>b.onclick=()=>{sel=b.dataset.id;dispatchEvent(new CustomEvent('studio:select'));renderList();renderDetail()});
 }
 function tableHTML(t){
- return `<div class="sec"><h3>${esc(t.title)}</h3><div class="tbw"><table class="tb"><thead><tr>${t.cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${t.rows.map((row,i)=>`<tr class="${t.pick===i?'pick':''}">${row.map(c=>{c=String(c);const cl=c[0]==='!'?'flag':c[0]==='+'?'good':'';return `<td class="${cl}">${esc(cl?c.slice(1):c)}</td>`}).join('')}</tr>`).join('')}</tbody></table></div></div>`;
+ return `<div class="sec"><h3>${esc(t.title)}</h3><div class="tbw"><table class="tb"><thead><tr>${t.cols.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${t.rows.map((row,i)=>`<tr class="${t.pick===i?'pick':''}">${row.map((c,j)=>{c=String(c);const cl=c[0]==='!'?'flag':c[0]==='+'?'good':'';return `<td class="${cl}" data-label="${esc(t.cols[j]||'')}">${esc(cl?c.slice(1):c)}</td>`}).join('')}</tr>`).join('')}</tbody></table></div></div>`;
 }
 function srcHTML(s){
  return `<div class="sec" data-sec="src"><h3>${esc(s.title)}</h3><div class="src">${s.lines.map(l=>`<div class="ln ${l[2]?'mk '+l[2]:''}"><span class="ref">${esc(l[0])}</span><span>${esc(l[1])}</span></div>`).join('')}</div></div>`;
