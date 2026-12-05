@@ -31,6 +31,19 @@
     document.body.appendChild(n); document.body.classList.add('has-mnav', 'k-' + kind);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount); else mount();
+  /* per-agent early access: a plain mailto link, no form, no tracking */
+  var EMAIL = 'daneshrana45-jza3mh@mail.grokbot.com';
+  function early(tries) {
+    if (kind !== 'agent' || document.querySelector('.ea-agent')) return;
+    var ttl = document.querySelector('.top .ttl'), P = window.P;
+    if (!ttl || !P || !P.name) { if (tries < 40) setTimeout(function () { early(tries + 1); }, 150); return; }
+    var body = 'Hi Studio team,\n\nI would like early access to ' + P.name + ' (' + P.job + ').\n\nI am: (individual / freelancer / small business / company)\nTeam size:\nTools I use:\nWhat I want it to handle first:\n\nThanks';
+    var a = document.createElement('a'); a.className = 'ea-agent';
+    a.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent('Studio early access: ' + P.name) + '&body=' + encodeURIComponent(body);
+    a.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + ICO.mail + '</svg><span>Want ' + P.name.replace(/[<>&]/g, '') + ' on your own data? <b>Request early access</b></span>';
+    var k = ttl.querySelector('.kpis'); if (k) ttl.insertBefore(a, k); else ttl.appendChild(a);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { early(0); }); else early(0);
   /* cache-free service worker so the site can be added to the home screen */
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
     window.addEventListener('load', function () { navigator.serviceWorker.register(root + 'sw.js', { scope: root }).catch(function () {}); });
