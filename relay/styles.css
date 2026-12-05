@@ -343,3 +343,4 @@ pre.stored{font:11px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;background:
   .toast{bottom:calc(80px + env(safe-area-inset-bottom))}
 }
 @media (max-width:360px){ .top h2{font-size:18px} .eyebrow{font-size:10.5px} }
+.de-item .ch i{color:#fff;font-size:11px}
