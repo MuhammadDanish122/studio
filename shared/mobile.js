@@ -42,6 +42,9 @@
     a.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent('Studio early access: ' + P.name) + '&body=' + encodeURIComponent(body);
     a.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + ICO.mail + '</svg><span>Want ' + P.name.replace(/[<>&]/g, '') + ' on your own data? <b>Request early access</b></span>';
     var k = ttl.querySelector('.kpis'); if (k) ttl.insertBefore(a, k); else ttl.appendChild(a);
+    /* link to the matching how-it-works guide, if there is one */
+    var g = me && me.dataset.guide;
+    if (g && !document.querySelector('.ea-guide')) { var gl = document.createElement('a'); gl.className = 'ea-guide'; gl.href = g; gl.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + ICO.doc + '</svg><span>Guide: ' + String(me.dataset.guideName || 'how it works').replace(/[<>&]/g, '') + '</span>'; a.parentNode.insertBefore(gl, a.nextSibling); }
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { early(0); }); else early(0);
   /* cache-free service worker so the site can be added to the home screen */
