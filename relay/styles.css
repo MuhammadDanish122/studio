@@ -3,7 +3,7 @@
   --bg:#0b0d12; --rail:#0d1016; --pane:#0f1218; --detail:#0c0e13;
   --s1:#141821; --s2:#191e28; --s3:#202634;
   --line:rgba(255,255,255,.065); --line2:rgba(255,255,255,.1);
-  --text:#e8ebf1; --text2:#c3c8d2; --mute:#8b93a3; --dim:#626a7a;
+  --text:#e8ebf1; --text2:#c3c8d2; --mute:#8b93a3; --dim:#858d9d;
   --acc:#5fd3ad; --acc-ink:#06241b; --acc-soft:rgba(95,211,173,.12); --acc-line:rgba(95,211,173,.28);
   --warn:#e6b35a; --r:14px; --r-sm:10px;
   font-family: Inter, -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
@@ -127,8 +127,8 @@ svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke
 /* channel marks */
 .ch{display:grid;place-items:center;color:#fff;flex:none}
 .ch svg{stroke:#fff}
-.ch-whatsapp{background:#1fa855} .ch-telegram{background:#2a9fd8} .ch-instagram{background:linear-gradient(135deg,#f5a53b,#d8346f 55%,#8a3ab9)}
-.ch-messenger{background:linear-gradient(135deg,#1e8bff,#7b5cff)} .ch-teams{background:#5b5fc7} .ch-gmail{background:#d9473a} .ch-outlook{background:#1272cf}
+.ch-whatsapp{background:#157f3e} .ch-telegram{background:#1a75a8} .ch-instagram{background:linear-gradient(135deg,#f5a53b,#d8346f 55%,#8a3ab9)}
+.ch-messenger{background:linear-gradient(135deg,#1e8bff,#7b5cff)} .ch-teams{background:#5b5fc7} .ch-gmail{background:#c13d31} .ch-outlook{background:#1272cf}
 
 /* inbox */
 .enc-badge{display:inline-flex;align-items:center;gap:7px;padding:6px 10px 6px 8px;border-radius:9px;background:var(--acc-soft);border:1px solid var(--acc-line);color:var(--acc);flex:none;text-align:left}
